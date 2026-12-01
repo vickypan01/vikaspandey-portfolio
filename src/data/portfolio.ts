@@ -13,8 +13,8 @@ export const profile = {
 export const highlights = [
   { value: "10+", label: "Years in web development" },
   { value: "300+", label: "Agile stories delivered" },
-  { value: "5", label: "Team members led" },
-  { value: "React", label: "Core frontend focus" },
+  { value: "8", label: "Team members led" },
+  { value: "React, TypeScript", label: "Core frontend focus" },
 ];
 
 export const experiences = [
@@ -44,11 +44,64 @@ export const experiences = [
 ];
 
 export const skills = [
-  { category: "Frontend", items: ["React 17+", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "React Router"] },
-  { category: "State & data", items: ["Redux Toolkit", "RTK Query", "TanStack Query", "Context API", "Jotai", "Zustand", "WebSockets"] },
-  { category: "Architecture", items: ["Micro-frontends", "Monorepos", "Design Systems", "SSR / SSG", "Reusable Components", "REST APIs"] },
-  { category: "Quality & delivery", items: ["Vitest", "Jest", "React Testing Library", "Cypress", "Webpack", "Git", "CI/CD", "Agile / SDLC"] },
-  { category: "Design", items: ["Figma", "Adobe Photoshop", "Adobe Illustrator", "Adobe InDesign", "UI/UX Design"] },
+  {
+    category: "Frontend",
+    items: [
+      "React 17+",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "React Router",
+    ],
+  },
+  {
+    category: "State & data",
+    items: [
+      "Redux Toolkit",
+      "RTK Query",
+      "TanStack Query",
+      "Context API",
+      "Jotai",
+      "Zustand",
+      "WebSockets",
+    ],
+  },
+  {
+    category: "Architecture",
+    items: [
+      "Micro-frontends",
+      "Monorepos",
+      "Design Systems",
+      "SSR / SSG",
+      "Reusable Components",
+      "REST APIs",
+    ],
+  },
+  {
+    category: "Quality & delivery",
+    items: [
+      "Vitest",
+      "Jest",
+      "React Testing Library",
+      "Cypress",
+      "Webpack",
+      "Git",
+      "CI/CD",
+      "Agile / SDLC",
+    ],
+  },
+  {
+    category: "Design",
+    items: [
+      "Figma",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Adobe InDesign",
+      "UI/UX Design",
+    ],
+  },
 ];
 
 export const projects = [
@@ -87,7 +140,16 @@ export const projects = [
 ];
 
 export const principles = [
-  ["Architecture first", "Establish clear boundaries, shared standards and scalable foundations early."],
-  ["Reusable by default", "Build composable components and design systems that improve consistency."],
-  ["Quality built in", "Use testing, code reviews, accessibility and performance as everyday practices."],
+  [
+    "Architecture first",
+    "Establish clear boundaries, shared standards and scalable foundations early.",
+  ],
+  [
+    "Reusable by default",
+    "Build composable components and design systems that improve consistency.",
+  ],
+  [
+    "Quality built in",
+    "Use testing, code reviews, accessibility and performance as everyday practices.",
+  ],
 ];

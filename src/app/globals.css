@@ -472,6 +472,7 @@ p {
   margin-left: 75px;
   margin-bottom: 65px;
 }
+
 .principle-card {
   padding: 25px;
   border: 1px solid var(--line);
@@ -491,6 +492,10 @@ p {
   line-height: 1.7;
   color: var(--muted);
   margin: 0;
+}
+.principle-card:hover {
+  transform: translateY(-5px);
+  border: 5px solid var(--accent);
 }
 .skills-grid {
   margin-left: 75px;
